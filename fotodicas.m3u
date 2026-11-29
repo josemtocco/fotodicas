@@ -148,7 +148,7 @@ https://amg00627-amg00627c9-runtime-latam-2613.playouts.now.amagi.tv/ts-us-w2-n1
 #EXTINF:-1 tvg-id="play-tv" tvg-name="Play TV" tvg-logo="https://fotodicas.com/img/play-tv.webp" group-title="TV Aberta",Play TV
 https://isaocorp.cloudecast.com/playtv/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-brasil" tvg-name="Rede Brasil" tvg-logo="https://fotodicas.com/img/rede-brasil.webp" group-title="TV Aberta",Rede Brasil
-https://redebrasil.nuvemplay.live/hls/stream.m3u8
+https://t.freetv.fun/live/rede-brasil.m3u8
 #EXTINF:-1 tvg-id="tv-brasil" tvg-name="TV Brasil" tvg-logo="" group-title="TV Aberta",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="tv-brasil-internacional" tvg-name="TV Brasil Internacional" tvg-logo="https://fotodicas.com/img/tv-brasil-internacional.webp" group-title="TV Aberta",TV Brasil Internacional
@@ -186,7 +186,7 @@ https://video10.logicahost.com.br/serieclassic/serieclassic/chunklist_w107455463
 #EXTINF:-1 tvg-id="top-tv-parana" tvg-name="TOP TV Paraná" tvg-logo="" group-title="Outros",TOP TV Paraná
 https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="tv-alternativa-gazeta-ma" tvg-name="TV Alternativa" tvg-logo="" group-title="Outros",TV Alternativa
-https://stmv5.samcast.com.br:443/wagner7919/wagner7919/playlist.m3u8
+https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-destak" tvg-name="TV Destak" tvg-logo="https://fotodicas.com/img/tv-destak.webp" group-title="Outros",TV Destak
 https://video03.logicahost.com.br/pascoal/pascoal/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-equinocio-macapa-amapa" tvg-name="TV Equinócio" tvg-logo="https://fotodicas.com/img/tv-equinocio-macapa-amapa.webp" group-title="Outros",TV Equinócio
