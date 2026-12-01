@@ -83,8 +83,6 @@ https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8
 #EXTINF:-1 tvg-id="classique-tv" tvg-name="Classique TV" tvg-logo="https://fotodicas.com/img/classique-tv.webp" group-title="Filmes",Classique TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
-#EXTINF:-1 tvg-id="classique-western-tv" tvg-name="Classique Western" tvg-logo="https://fotodicas.com/img/classique-tv-western.webp" group-title="Filmes",Classique Western
-https://stmv2.painelvideocast.com.br/classiquew/classiquew/playlist.m3u8
 #EXTINF:-1 tvg-id="gospel-movie-television" tvg-name="Gospel Movie Television" tvg-logo="https://fotodicas.com/img/gospel-movies-television.webp" group-title="Filmes",Gospel Movie Television
 https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-aracati" tvg-name="TV Aracati" tvg-logo="https://fotodicas.com/img/tv-aracati.webp" group-title="Filmes",TV Aracati
