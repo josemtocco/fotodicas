@@ -183,6 +183,8 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/chunklist.m3u8
 https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/index.m3u8
 #EXTINF:-1 tvg-id="series-classicas" tvg-name="Séries Clássicas" tvg-logo="https://fotodicas.com/img/series-classicas.webp" group-title="Outros",Séries Clássicas
 https://video10.logicahost.com.br/serieclassic/serieclassic/chunklist_w1074554632.m3u8
+#EXTINF:-1 tvg-id="top-tv-parana" tvg-name="TOP TV Paraná" tvg-logo="" group-title="Outros",TOP TV Paraná
+https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="tv-alternativa-gazeta-ma" tvg-name="TV Alternativa" tvg-logo="" group-title="Outros",TV Alternativa
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-destak" tvg-name="TV Destak" tvg-logo="https://fotodicas.com/img/tv-destak.webp" group-title="Outros",TV Destak
@@ -196,7 +198,7 @@ https://stmv1.paineltv.net/tvjapi/tvjapi/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-master" tvg-name="TV Master" tvg-logo="" group-title="Outros",TV Master
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/chunklist_w1177863025.m3u8
 #EXTINF:-1 tvg-id="tv-nova-play" tvg-name="TV Nova Play" tvg-logo="https://fotodicas.com/img/tv-nova-play.webp" group-title="Outros",TV Nova Play
-https://stream1.freetv.fun/play-tv-1.m3u8
+https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="tv-ouro-negro-bahia" tvg-name="TV Ouro Negro" tvg-logo="https://fotodicas.com/tv/ao-vivo/tv-ouro-negro-salvador-bahia-ao-vivo-online-24-horas-hd-gratis.webp" group-title="Outros",TV Ouro Negro
 https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-pombal-bahia" tvg-name="TV Pombal" tvg-logo="https://fotodicas.com/img/tv-pombal-bahia.webp" group-title="Outros",TV Pombal
