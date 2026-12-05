@@ -106,13 +106,11 @@ https://stmv6.voxtvhd.com.br/canal1/canal1/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-universal" tvg-name="Igreja Universal" tvg-logo="https://fotodicas.com/img/tv-universal.webp" group-title="Religiosos",Igreja Universal
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist_0fbddf6a-70ed-4128-aef8-f545603a1386.m3u8
 #EXTINF:-1 tvg-id="rit-tv" tvg-name="RIT TV" tvg-logo="https://fotodicas.com/img/rit-tv.webp" group-title="Religiosos",RIT TV
-https://stream.ecast.com.br/rit-tv/tracks-v1a1/mono.m3u8
+https://acesso.ecast.site:3648/live/ritlive.m3u8
 #EXTINF:-1 tvg-id="tv-igreja-mundial" tvg-name="TV Igreja Mundial" tvg-logo="https://fotodicas.com/img/tv-igreja-mundial.webp" group-title="Religiosos",TV Igreja Mundial
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="tv-novo-tempo" tvg-name="TV Novo Tempo" tvg-logo="https://fotodicas.com/img/novo-tempo.webp" group-title="Religiosos",TV Novo Tempo
 https://stream.live.novotempo.com/tv/smil:tvnovotempo.smil/chunklist_b3628000_slpor.m3u8
-#EXTINF:-1 tvg-id="tv-pai-eterno" tvg-name="TV Pai Eterno" tvg-logo="https://fotodicas.com/img/tv-pai-eterno.webp" group-title="Religiosos",TV Pai Eterno
-https://video09.logicahost.com.br/paieterno/paieterno/main_stream.m3u8
 #EXTINF:-1 tvg-id="tv-seculo-21" tvg-name="TV Século 21" tvg-logo="https://fotodicas.com/img/tv-seculo-21.webp" group-title="Religiosos",TV Século 21
 https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/chunklist.m3u8
 #EXTINF:-1 tvg-id="gospel-cartoon" tvg-name="Gospel Cartoon" tvg-logo="https://fotodicas.com/img/gospel-cartoon.webp" group-title="Desenhos",Gospel Cartoon
@@ -137,7 +135,7 @@ https://video03.logicahost.com.br/topmixtv/topmixtv/playlist.m3u8
 https://isaocorp.cloudecast.com/toptv/index.m3u8
 #EXTINF:-1 tvg-id="trace-tv-brasil" tvg-name="Trace TV Brasil" tvg-logo="https://fotodicas.com/img/trace-tv-brasil.png" group-title="Música",Trace TV Brasil
 https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
-#EXTINF:-1 tvg-id="radio-jovem-pan-news" tvg-name="Rádio Jovem Pan News" tvg-logo="" group-title="Rádios",Rádio Jovem Pan News
+#EXTINF:-1 tvg-id="radio-jovem-pan-news" tvg-name="Rádio Jovem Pan News" tvg-logo="https://fotodicas.com/img/radio-jovem-pan-news.webp" group-title="Rádios",Rádio Jovem Pan News
 https://d6yfbj4xxtrod.cloudfront.net/out/v1/7836eb391ec24452b149f3dc6df15bbd/index_2.m3u8
 #EXTINF:-1 tvg-id="amazon-sat" tvg-name="Amazon Sat" tvg-logo="https://fotodicas.com/img/amazon_sat.webp" group-title="Documentário",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
