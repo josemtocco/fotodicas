@@ -1,26 +1,26 @@
 canal;categoria;status;detalhe;falhas;link
-Agro Canal;Agronegócio;embed;player de terceiros (sem link direto);6;
-AgroBrasil;Agronegócio;embed;player de terceiros (sem link direto);6;
+Agro Canal;Agronegócio;sem_link;sem link no site;6;
+AgroBrasil;Agronegócio;sem_link;sem link no site;6;
 AgroMais;Agronegócio;sem_link;sem link no site;6;
 Canal do Criador;Agronegócio;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV MS;Agronegócio;sem_link;sem link no site;6;
-Terra Viva;Agronegócio;embed;player de terceiros (sem link direto);6;
-Band Bahia (BA);Band;embed;player de terceiros (sem link direto);6;
+Terra Viva;Agronegócio;sem_link;sem link no site;6;
+Band Bahia (BA);Band;sem_link;sem link no site;6;
 Band Campinas (SP);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 Band Minas (MG);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 Band Paraná (PR);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 Band Pará, RBA TV;Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8
 Band Paulista (SP);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 Band RS, Porto Alegre (RS);Band;quebrado;sem resposta;6;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/chunklist_w623985217_b1596000.m3u8
-Band Rio (RJ);Band;embed;player de terceiros (sem link direto);6;
+Band Rio (RJ);Band;sem_link;sem link no site;6;
 Band São Paulo (SP);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-TV Arapuan (Band PB);Band;quebrado;sem resposta;1;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
-TV Tribuna Band (PE);Band;embed;player de terceiros (sem link direto);6;
+TV Arapuan (Band PB);Band;quebrado;sem resposta;2;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+TV Tribuna Band (PE);Band;sem_link;sem link no site;6;
 Gospel Cartoon;Desenhos;ok;video ok;0;https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 Os Jetsons;Desenhos;ok;video ok;0;https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 Os Simpsons;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Pica-Pau;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
-Retro Cartoon;Desenhos;quebrado;sem resposta;4;https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
+Retro Cartoon;Desenhos;quebrado;sem resposta;5;https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
 7-Maravilhas do Mundo;Documentário;youtube;player do YouTube (nao abre no SS IPTV);6;
 Amazon Sat;Documentário;ok;video ok;0;https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 Nasa TV;Documentário;quebrado;sem resposta;6;https://nasaplus.akamaized.net/output/14697-0.m3u8
@@ -49,14 +49,14 @@ Assista TV Globo ES;Globo;sem_link;sem link no site;6;
 Assistir TV Cabo Branco;Globo;sem_link;sem link no site;6;
 Assistir TV Gazeta Rio Branco;Globo;sem_link;sem link no site;6;
 Assistir TV Liberal;Globo;sem_link;sem link no site;6;
-EPTV Central;Globo;inconclusivo;rede: URLError;0;https://stlvs.click/globosp-eptvcentral/tracks-v1a1/mono.m3u8
 EPTV Central;Globo;sem_link;sem link no site;6;
+EPTV Central;Globo;inconclusivo;rede: URLError;0;https://stlvs.click/globosp-eptvcentral/tracks-v1a1/mono.m3u8
 Globo Bahia (BA TV);Globo;sem_link;sem link no site;6;
 Globo Bauru;Globo;sem_link;sem link no site;6;
 Globo Brasília (DF);Globo;sem_link;sem link no site;6;
 Globo Fortaleza;Globo;sem_link;sem link no site;6;
 Globo MS;Globo;sem_link;sem link no site;6;
-Globo Maceió;Globo;embed;player de terceiros (sem link direto);6;
+Globo Maceió;Globo;sem_link;sem link no site;6;
 Globo Minas (MG);Globo;sem_link;sem link no site;6;
 Globo Nordeste (PE);Globo;sem_link;sem link no site;6;
 Globo Paraná;Globo;sem_link;sem link no site;6;
@@ -98,7 +98,7 @@ CNBC Times Brasil;Notícias;sem_link;sem link no site;6;
 CNN Brasil;Notícias;sem_link;sem link no site;6;
 CNN Brasil Money;Notícias;sem_link;sem link no site;6;
 Canal Rural;Notícias;ok;video ok;0;https://isaocorp.cloudecast.com/canalrural/tracks-v1a1/mono.m3u8
-Canal do Boi;Notícias;embed;player de terceiros (sem link direto);6;
+Canal do Boi;Notícias;sem_link;sem link no site;6;
 DW News;Notícias;ok;video ok;0;https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 Euronews;Notícias;youtube;player do YouTube (nao abre no SS IPTV);6;
 France 24;Notícias;youtube;player do YouTube (nao abre no SS IPTV);6;
@@ -118,8 +118,8 @@ Assistir TV Amplitude de Juara;Outros;ok;video ok;0;https://cdn.live.br1.jmvstre
 CATVE;Outros;ok;video ok;0;https://5b33b873179a2.streamlock.net:1443/live/livestream/chunklist_w722768048.m3u8
 CBN Rio (RJ);Outros;sem_link;sem link no site;6;
 CBN SP;Outros;sem_link;sem link no site;6;
-CNT Bahia Ao Vivo e;Outros;embed;player de terceiros (sem link direto);6;
-Cinemais Ao Vivo e;Outros;embed;player de terceiros (sem link direto);6;
+CNT Bahia Ao Vivo e;Outros;sem_link;sem link no site;6;
+Cinemais Ao Vivo e;Outros;sem_link;sem link no site;6;
 DW Brasil;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 DW English;Outros;ok;video ok;0;https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
 DW Español;Outros;ok;video ok;0;https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
@@ -153,7 +153,7 @@ TV Master;Outros;ok;video ok;0;https://5b33b873179a2.streamlock.net:1443/mastert
 TV Nova Play;Outros;ok;video ok;0;https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8
 TV Oeste;Outros;sem_link;sem link no site;6;
 TV Ouro Negro;Outros;ok;video ok;0;https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
-TV Pombal;Outros;ok;video ok;0;https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/main_stream.m3u8
+TV Pombal;Outros;quebrado;sem resposta;1;https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/main_stream.m3u8
 TV SIM Linhares;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Senado Federal;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Subaé;Outros;sem_link;sem link no site;6;
@@ -190,7 +190,7 @@ Record PB. Tv Correio;Record;sem_link;sem link no site;6;
 Record Paulista (SP);Record;sem_link;sem link no site;6;
 Record RN;Record;ok;video ok;0;https://video08.logicahost.com.br/portaldatropical02/portaldatropical02/main_stream.m3u8
 Record RO. Sic Tv Rondônia;Record;ok;video ok;0;https://5b33b873179a2.streamlock.net:1443/canal17/livestream/chunklist_w1103931632.m3u8
-Record Reino Unido;Record;youtube;player do YouTube (nao abre no SS IPTV);6;
+Record Reino Unido;Record;sem_link;sem link no site;6;
 Record Rio Preto;Record;sem_link;sem link no site;6;
 Record Rio de Janeiro (RJ);Record;sem_link;sem link no site;6;
 Record São José do Rio Preto;Record;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
@@ -270,5 +270,5 @@ TV Brasil 2;TV Aberta;ok;video ok;0;https://tvbrasil-stream.ebc.com.br/index.m3u
 TV Brasil Internacional;TV Aberta;ok;video ok;0;https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
 TV Cultura;TV Aberta;ok;video ok;0;https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 TV Escola;TV Aberta;sem_link;sem link no site;6;
-TV Gazeta;TV Aberta;embed;player de terceiros (sem link direto);6;
+TV Gazeta;TV Aberta;sem_link;sem link no site;6;
 TVI Internacional;TV Aberta;sem_link;sem link no site;6;
