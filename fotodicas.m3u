@@ -117,8 +117,6 @@ https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/chunklist.m3u
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 #EXTINF:-1 tvg-id="os-jetsons" tvg-name="Os Jetsons" tvg-logo="https://fotodicas.com/img/os-jetsons.webp" group-title="Desenhos",Os Jetsons
 https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
-#EXTINF:-1 tvg-id="retro-cartoon" tvg-name="Retro Cartoon" tvg-logo="https://fotodicas.com/img/retro-cartoon.webp" group-title="Desenhos",Retro Cartoon
-https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
 #EXTINF:-1 tvg-id="elemental-channel" tvg-name="Elemental Channel" tvg-logo="https://fotodicas.com/img/elemental-channel.webp" group-title="Música",Elemental Channel
 https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 #EXTINF:-1 tvg-id="kpop-tv-play" tvg-name="Kpop TV Play" tvg-logo="https://fotodicas.com/img/kpop-tv-play.webp" group-title="Música",Kpop TV Play
@@ -175,6 +173,8 @@ https://stmv1.srvif.com/novabarreiros/novabarreiros/playlist.m3u8
 https://stmv1.paineltv.net/redeclonetv/redeclonetv/master.m3u8
 #EXTINF:-1 tvg-id="rede-familia" tvg-name="Rede Família" tvg-logo="" group-title="Outros",Rede Família
 https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8
+#EXTINF:-1 tvg-id="rede-minas" tvg-name="Rede Minas" tvg-logo="" group-title="Outros",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_w449142325_b2771072.m3u8
 #EXTINF:-1 tvg-id="rede-web-tv-rwtv" tvg-name="Rede Web TV" tvg-logo="" group-title="Outros",Rede Web TV
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/chunklist.m3u8
 #EXTINF:-1 tvg-id="rtp-madeira" tvg-name="RTP Madeira" tvg-logo="" group-title="Outros",RTP Madeira
