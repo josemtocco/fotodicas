@@ -14,7 +14,7 @@ Band Paulista (SP);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-1
 Band RS, Porto Alegre (RS);Band;quebrado;sem resposta;6;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/chunklist_w623985217_b1596000.m3u8
 Band Rio (RJ);Band;embed;player de terceiros (sem link direto);6;
 Band São Paulo (SP);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-TV Arapuan (Band PB);Band;ok;video ok;0;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+TV Arapuan (Band PB);Band;quebrado;sem resposta;1;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 TV Tribuna Band (PE);Band;embed;player de terceiros (sem link direto);6;
 Gospel Cartoon;Desenhos;ok;video ok;0;https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 Os Jetsons;Desenhos;ok;video ok;0;https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
@@ -28,7 +28,7 @@ O Triângulo das Bermudas;Documentário;youtube;player do YouTube (nao abre no S
 All Sports TV;Esporte;sem_link;sem link no site;6;
 CazéTV;Esporte;ok;video ok;0;https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 Motorvision.pt;Esporte;ok;video ok;0;https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
-Red Bull TV;Esporte;ok;video ok;0;https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8
+Red Bull TV;Esporte;quebrado;sem resposta;1;https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8
 Canal 29;Filmes;quebrado;sem resposta;6;https://cdn.live.br1.jmvstream.com/webtv/trespassostv/playlist/chunklist.m3u8
 Casablanca (1942);Filmes;sem_link;sem link no site;6;
 Classique TV;Filmes;ok;video ok;0;https://stmv1.srvif.com/classique/classique/playlist.m3u8
@@ -108,7 +108,7 @@ NHK World;Notícias;quebrado;sem resposta;6;https://masterpl.hls.nhkworld.jp/hls
 RTP AÇORES (PT);Notícias;ok;video ok;0;https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/chunklist_b1290000_slpor.m3u8
 RTP Internacional (PT);Notícias;inconclusivo;rede: URLError;0;https://streaming.belugacdn.link/XXXXXXXXbandnews.m3u8
 RTP Madeira (PT);Notícias;ok;video ok;0;https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/index.m3u8
-RTP Notícias (PT);Notícias;youtube;player do YouTube (nao abre no SS IPTV);2;
+RTP Notícias (PT);Notícias;youtube;player do YouTube (nao abre no SS IPTV);3;
 RTP África (PT);Notícias;youtube;player do YouTube (nao abre no SS IPTV);6;
 Rai News 24;Notícias;ok;video ok;0;https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 Record News;Notícias;ok;video ok;0;https://run-rnw-rn.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
@@ -119,7 +119,6 @@ TV Osório News;Notícias;ok;video ok;0;https://stmv2.srvsh.com.br/0003/0003/chu
 TV5Monde;Notícias;ok;video ok;0;https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch_480.m3u8
 Assista TV Amplitude de Juína (MT) Online Grátis em;Outros;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/chunklist.m3u8
 Assistir NSC TV Florianópolis;Outros;sem_link;sem link no site;6;
-Assistir RTP1;Outros;quebrado;sem resposta;1;https://stream1.freetv.fun/rtp-3-3.m3u8
 Assistir TV Amplitude de Juara;Outros;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 CATVE;Outros;ok;video ok;0;https://5b33b873179a2.streamlock.net:1443/live/livestream/chunklist_w722768048.m3u8
 CBN Rio (RJ);Outros;sem_link;sem link no site;6;
@@ -139,6 +138,7 @@ Mega TV;Outros;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvuniversal
 Nova Barreiros Web TV;Outros;ok;video ok;0;https://stmv1.srvif.com/novabarreiros/novabarreiros/playlist.m3u8
 PPTV Channel;Outros;quebrado;sem resposta;6;https://srv5.zcast.com.br/rbr/rbr/chunklist_w1843087781.m3u8
 Porto Canal Ao Vivo Online e Grátis + Programação;Outros;ok;video ok;0;https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/chunklist_b1996000_slen.m3u8
+RTP1 Ao Vivo e em Direto;Outros;quebrado;sem resposta;2;https://stream1.freetv.fun/rtp-3-3.m3u8
 Rede Clone TV;Outros;inconclusivo;rede: URLError;0;https://stmv1.paineltv.net/redeclonetv/redeclonetv/master.m3u8
 Rede Família;Outros;ok;video ok;0;https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8
 Rede Premium;Outros;sem_link;sem link no site;6;
@@ -157,7 +157,7 @@ TV Justiça;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Master;Outros;ok;video ok;0;https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/chunklist_w1177863025.m3u8
 TV Nova Play;Outros;ok;video ok;0;https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8
 TV Oeste;Outros;sem_link;sem link no site;6;
-TV Ouro Negro;Outros;ok;video ok;0;https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
+TV Ouro Negro;Outros;quebrado;sem resposta;1;https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
 TV Pombal;Outros;ok;video ok;0;https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/main_stream.m3u8
 TV SIM Linhares;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Senado Federal;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
@@ -167,7 +167,7 @@ TV UESB;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Web Sul Bahia;Outros;ok;video ok;0;https://a.cdni.live/radiomultimidia/radiomultimidia/chunklist_w108206305.m3u8
 TVC / TV Cidade Araçatuba;Outros;sem_link;sem link no site;6;
 TVE Bahia;Outros;sem_link;sem link no site;6;
-TVE RS;Outros;quebrado;sem resposta;1;https://streaming.procergs.com.br:8443/tve/smil:tve-s.smil/chunklist_w2134418159_b5728000.m3u8
+TVE RS;Outros;ok;video ok;0;https://streaming.procergs.com.br:8443/tve/smil:tve-s.smil/chunklist_w2134418159_b5728000.m3u8
 Tela Viva;Outros;quebrado;sem resposta;6;https://srv4.zcast.com.br/telavivatv/telavivatv/playlist.m3u8
 Tv Grão Pará;Outros;inconclusivo;rede: URLError;0;https://video01.kshost.com.br:4443/moises3834/moises3834/master.m3u8
 Tv Progresso;Outros;sem_link;sem link no site;6;
@@ -232,7 +232,7 @@ TV São Luís;RedeTV;ok;video ok;0;https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8
 Assistir NSC TV;Religiosos;sem_link;sem link no site;6;
 Boa Vontade. LBV;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Igreja Universal;Religiosos;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist_0fbddf6a-70ed-4128-aef8-f545603a1386.m3u8
-RIT TV;Religiosos;ok;video ok;0;https://acesso.ecast.site:3648/live/ritlive.m3u8
+RIT TV;Religiosos;ok;video ok;0;https://stream.ecast.com.br/rit-tv/tracks-v1a1/mono.m3u8
 Rede Brasil RBC;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Rede Gospel;Religiosos;ok;video ok;0;https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 Rede Vida;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
@@ -252,7 +252,7 @@ Rede Massa;SBT;sem_link;sem link no site;6;
 SBT;SBT;ok;video ok;0;https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8
 SBT Brasília (DF);SBT;quebrado;sem resposta;6;https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/chunklist_w1573018325.m3u8
 SBT Cuiabá;SBT;ok;video ok;0;https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
-SBT Interior (SP);SBT;quebrado;sem resposta;1;https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
+SBT Interior (SP);SBT;quebrado;sem resposta;2;https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 SBT Pará;SBT;quebrado;sem resposta;6;https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/chunklist_w1573018325.m3u8
 SBT RJ;SBT;sem_link;sem link no site;6;
 SBT RS;SBT;quebrado;sem resposta;6;https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/chunklist_w1573018325.m3u8
