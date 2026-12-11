@@ -91,6 +91,8 @@ https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
 #EXTINF:-1 tvg-id="red-bull-tv" tvg-name="Red Bull TV" tvg-logo="https://fotodicas.com/img/all-sports.webp" group-title="Esporte",Red Bull TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8
+#EXTINF:-1 tvg-id="tv-cariocanet" tvg-name="Assistir TV Carioca Internacional" tvg-logo="https://fotodicas.com/img/tv-carioca.webp" group-title="Filmes",Assistir TV Carioca Internacional
+https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/main_stream.m3u8
 #EXTINF:-1 tvg-id="classique-tv" tvg-name="Classique TV" tvg-logo="https://fotodicas.com/img/classique-tv.webp" group-title="Filmes",Classique TV
 https://stmv1.srvif.com/classique/classique/playlist.m3u8
 #EXTINF:-1 tvg-id="gospel-movie-television" tvg-name="Gospel Movie Television" tvg-logo="https://fotodicas.com/img/gospel-movies-television.webp" group-title="Filmes",Gospel Movie Television
