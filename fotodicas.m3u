@@ -83,6 +83,8 @@ https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/chunklist_w
 https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/chunklist.m3u8
 #EXTINF:-1 tvg-id="tv-cidade-verde-sbt-pi" tvg-name="TV Cidade Verde" tvg-logo="" group-title="SBT",TV Cidade Verde
 https://6836041ea1117.streamlock.net/cverde/cverde/chunklist_w694025832.m3u8
+#EXTINF:-1 tvg-id="cazetv" tvg-name="CazéTV" tvg-logo="https://fotodicas.com/img/cazetv.webp" group-title="Esporte",CazéTV
+https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="motorvision-pt" tvg-name="Motorvision.pt" tvg-logo="https://fotodicas.com/img/motorvision-pt.webp" group-title="Esporte",Motorvision.pt
 https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
 #EXTINF:-1 tvg-id="classique-tv" tvg-name="Classique TV" tvg-logo="https://fotodicas.com/img/classique-tv.webp" group-title="Filmes",Classique TV
@@ -108,7 +110,7 @@ https://stmv6.voxtvhd.com.br/canal1/canal1/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-universal" tvg-name="Igreja Universal" tvg-logo="https://fotodicas.com/img/iurd-tv.webp" group-title="Religiosos",Igreja Universal
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist_0fbddf6a-70ed-4128-aef8-f545603a1386.m3u8
 #EXTINF:-1 tvg-id="rit-tv" tvg-name="RIT TV" tvg-logo="https://fotodicas.com/img/rit-tv.webp" group-title="Religiosos",RIT TV
-https://acesso.ecast.site:3648/live/ritlive.m3u8
+https://stream.ecast.com.br/rit-tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="tv-igreja-mundial" tvg-name="TV Igreja Mundial" tvg-logo="https://fotodicas.com/img/tv-igreja-mundial.webp" group-title="Religiosos",TV Igreja Mundial
 https://igrejamundial.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="tv-novo-tempo" tvg-name="TV Novo Tempo" tvg-logo="https://fotodicas.com/img/novo-tempo.webp" group-title="Religiosos",TV Novo Tempo
@@ -121,6 +123,8 @@ https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/chunklist.m3u
 https://isaocorp.cloudecast.com/canalrural/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="gospel-cartoon" tvg-name="Gospel Cartoon" tvg-logo="https://fotodicas.com/img/gospel-cartoon.webp" group-title="Desenhos",Gospel Cartoon
 https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
+#EXTINF:-1 tvg-id="os-jetsons" tvg-name="Os Jetsons" tvg-logo="https://fotodicas.com/img/os-jetsons.webp" group-title="Desenhos",Os Jetsons
+https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 #EXTINF:-1 tvg-id="elemental-channel" tvg-name="Elemental Channel" tvg-logo="https://fotodicas.com/img/elemental-channel.webp" group-title="Música",Elemental Channel
 https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 #EXTINF:-1 tvg-id="kpop-tv-play" tvg-name="Kpop TV Play" tvg-logo="https://fotodicas.com/img/kpop-tv-play.webp" group-title="Música",Kpop TV Play
@@ -133,6 +137,8 @@ https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
 #EXTINF:-1 tvg-id="top-mix-tv" tvg-name="TOP Mix TV" tvg-logo="https://fotodicas.com/img/top-mix-tv.webp" group-title="Música",TOP Mix TV
 https://video03.logicahost.com.br/topmixtv/topmixtv/playlist.m3u8
+#EXTINF:-1 tvg-id="top-tv" tvg-name="Top TV" tvg-logo="https://fotodicas.com/img/top-tv.webp" group-title="Música",Top TV
+https://isaocorp.cloudecast.com/toptv/index.m3u8
 #EXTINF:-1 tvg-id="trace-tv-brasil" tvg-name="Trace TV Brasil" tvg-logo="https://fotodicas.com/img/trace-tv-brasil.png" group-title="Música",Trace TV Brasil
 https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-id="radio-jovem-pan-news" tvg-name="Rádio Jovem Pan News" tvg-logo="https://fotodicas.com/img/radio-jovem-pan-news.webp" group-title="Rádios",Rádio Jovem Pan News
@@ -140,7 +146,7 @@ https://d6yfbj4xxtrod.cloudfront.net/out/v1/7836eb391ec24452b149f3dc6df15bbd/ind
 #EXTINF:-1 tvg-id="amazon-sat" tvg-name="Amazon Sat" tvg-logo="https://fotodicas.com/img/amazon_sat.webp" group-title="Documentário",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="canal-futura" tvg-name="Canal Futura" tvg-logo="https://fotodicas.com/img/canal-futura.webp" group-title="TV Aberta",Canal Futura
-https://tv.unisc.br/hls/test.m3u8
+https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-id="masterchef-brasil" tvg-name="MasterChef" tvg-logo="https://fotodicas.com/img/masterchef-brasil.webp" group-title="TV Aberta",MasterChef
 https://amg00627-amg00627c9-runtime-latam-2613.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg00627-banijayfast-masterchefbrazil-runtimelatam/cb543d167c6c638884cb3e65cef046a0f9661fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87ea341763a1d759f9bac7bc089655ce183503528b37b1e51ff0e14c0530a60dcef1510ca6ce02a4b43aa4d3d0733d4bb08aa7f4fc2d50e8c62288afbdc7c30280b5f820c5bb6f60cf5f8b55d448b38c3022d72b4179f0a6173e3e66ed992e229dc12cc2fad36b5a8c2e8a2301c525c51836ad13b1c4c2a3db88d7c81c05eb7a0f6019e1bc249347b77e7b681eb0c48eed69fee998da98c55857afd882ac15036ae0c9705e35aef3afd59f7b11ce7c5cfaed85f3378d0783787d9d656cb1520c295c6b1d3c8d0766e90f5153774c862e7122a2d9cf2f1e4e5a925bbb9398cb8651c7795df15dbd5858ae1b4825d8f65e4f3b4c96d0c1e3844358f53f4ce369b318b2cf38e0137061c11fed4058dc6fe5b336940c9d20e85434be88bdac3f90729cf661442a7318c084b3cbe410616d224f79e337b9a665bd5475ad56c75d112b2e856b0cdbcc80921bcd2cb43851ec9bc18d7f00db12d711935bafc2850525f3fb7ca631e3b6dcc55eeb09bb927e96162297d4ca6cff2dae08e5984a875b77bc768e5351c/180/1920x1080_6046040/index.m3u8
 #EXTINF:-1 tvg-id="rede-brasil" tvg-name="Rede Brasil" tvg-logo="https://fotodicas.com/img/rede-brasil.webp" group-title="TV Aberta",Rede Brasil
@@ -157,8 +163,6 @@ https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/chunklist.m3u8
 #EXTINF:-1 tvg-id="catve" tvg-name="CATVE" tvg-logo="" group-title="Outros",CATVE
 https://5b33b873179a2.streamlock.net:1443/live/livestream/chunklist_w722768048.m3u8
-#EXTINF:-1 tvg-id="cazetv" tvg-name="CazéTV" tvg-logo="https://fotodicas.com/img/cazetv.webp" group-title="Outros",CazéTV
-https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="dw-english" tvg-name="DW English" tvg-logo="" group-title="Outros",DW English
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="gln-tv" tvg-name="GLN TV" tvg-logo="" group-title="Outros",GLN TV
@@ -173,8 +177,6 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-masterchef-lgbr/
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="nova-barreiros-web-tv" tvg-name="Nova Barreiros Web TV" tvg-logo="" group-title="Outros",Nova Barreiros Web TV
 https://stmv1.srvif.com/novabarreiros/novabarreiros/playlist.m3u8
-#EXTINF:-1 tvg-id="os-jetsons" tvg-name="Os Jetsons" tvg-logo="https://fotodicas.com/img/os-jetsons.webp" group-title="Outros",Os Jetsons
-https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 #EXTINF:-1 tvg-id="porto-canal" tvg-name="Porto Canal Ao Vivo Online e Grátis + Programação" tvg-logo="https://fotodicas.com/img/porto-canal.png" group-title="Outros",Porto Canal Ao Vivo Online e Grátis + Programação
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/chunklist_b1996000_slen.m3u8
 #EXTINF:-1 tvg-id="rede-clone" tvg-name="Rede Clone TV" tvg-logo="" group-title="Outros",Rede Clone TV
@@ -185,8 +187,6 @@ https://run-rufb.otteravision.com/run/rufb/rufb_720.m3u8
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/chunklist.m3u8
 #EXTINF:-1 tvg-id="series-classicas" tvg-name="Séries Clássicas" tvg-logo="https://fotodicas.com/img/series-classicas.webp" group-title="Outros",Séries Clássicas
 https://video10.logicahost.com.br/serieclassic/serieclassic/chunklist_w1074554632.m3u8
-#EXTINF:-1 tvg-id="top-tv" tvg-name="Top TV" tvg-logo="https://fotodicas.com/img/top-tv.webp" group-title="Outros",Top TV
-https://isaocorp.cloudecast.com/toptv/index.m3u8
 #EXTINF:-1 tvg-id="top-tv-parana" tvg-name="TOP TV Paraná" tvg-logo="" group-title="Outros",TOP TV Paraná
 https://isaocorp.cloudecast.com/toptv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="tv-alternativa-gazeta-ma" tvg-name="TV Alternativa" tvg-logo="" group-title="Outros",TV Alternativa
@@ -202,7 +202,7 @@ https://stmv1.paineltv.net/tvjapi/tvjapi/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-master" tvg-name="TV Master" tvg-logo="" group-title="Outros",TV Master
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/chunklist_w1177863025.m3u8
 #EXTINF:-1 tvg-id="tv-nova-play" tvg-name="TV Nova Play" tvg-logo="https://fotodicas.com/img/tv-nova-play.webp" group-title="Outros",TV Nova Play
-https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8
+https://stream1.freetv.fun/play-tv-1.m3u8
 #EXTINF:-1 tvg-id="tv-ouro-negro-bahia" tvg-name="TV Ouro Negro" tvg-logo="https://fotodicas.com/tv/ao-vivo/tv-ouro-negro-salvador-bahia-ao-vivo-online-24-horas-hd-gratis.webp" group-title="Outros",TV Ouro Negro
 https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-pombal-bahia" tvg-name="TV Pombal" tvg-logo="https://fotodicas.com/img/tv-pombal-bahia.webp" group-title="Outros",TV Pombal
