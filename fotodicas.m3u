@@ -161,8 +161,6 @@ https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-id="tv-amplitude-juina" tvg-name="Assista TV Amplitude de Juína (MT) Online Grátis em" tvg-logo="https://fotodicas.com/img/tv-amplitude.webp" group-title="Outros",Assista TV Amplitude de Juína (MT) Online Grátis em
 https://cdn.live.br1.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/chunklist.m3u8
-#EXTINF:-1 tvg-id="catve" tvg-name="CATVE" tvg-logo="" group-title="Outros",CATVE
-https://5b33b873179a2.streamlock.net:1443/live/livestream/chunklist_w722768048.m3u8
 #EXTINF:-1 tvg-id="dw-english" tvg-name="DW English" tvg-logo="" group-title="Outros",DW English
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
 #EXTINF:-1 tvg-id="gln-tv" tvg-name="GLN TV" tvg-logo="" group-title="Outros",GLN TV
