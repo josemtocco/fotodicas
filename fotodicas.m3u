@@ -27,8 +27,6 @@ https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991
 https://stmv2.srvsh.com.br/0003/0003/chunklist_w1580813999.m3u8
 #EXTINF:-1 tvg-id="tv5monde" tvg-name="TV5Monde" tvg-logo="https://fotodicas.com/img/tv5monde.webp" group-title="Notícias",TV5Monde
 https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch_480.m3u8
-#EXTINF:-1 tvg-id="eptv-central" tvg-name="EPTV Central" tvg-logo="" group-title="Globo",EPTV Central
-https://stlvs.click/globosp-eptvcentral/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="inter-tv-serramar" tvg-name="Inter TV Serra Mar" tvg-logo="" group-title="Globo",Inter TV Serra Mar
 https://stlvs.click/globorj-intertvserramar/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="tv-gazeta-maceio-al" tvg-name="TV Gazeta" tvg-logo="https://fotodicas.com/img/tv-gazeta-maceio-al.webp" group-title="Globo",TV Gazeta
@@ -200,7 +198,7 @@ https://stmv1.paineltv.net/tvjapi/tvjapi/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-master" tvg-name="TV Master" tvg-logo="" group-title="Outros",TV Master
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/chunklist_w1177863025.m3u8
 #EXTINF:-1 tvg-id="tv-nova-play" tvg-name="TV Nova Play" tvg-logo="https://fotodicas.com/img/tv-nova-play.webp" group-title="Outros",TV Nova Play
-https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8
+https://stream1.freetv.fun/play-tv-1.m3u8
 #EXTINF:-1 tvg-id="tv-ouro-negro-bahia" tvg-name="TV Ouro Negro" tvg-logo="https://fotodicas.com/tv/ao-vivo/tv-ouro-negro-salvador-bahia-ao-vivo-online-24-horas-hd-gratis.webp" group-title="Outros",TV Ouro Negro
 https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-pombal-bahia" tvg-name="TV Pombal" tvg-logo="https://fotodicas.com/img/tv-pombal-bahia.webp" group-title="Outros",TV Pombal
