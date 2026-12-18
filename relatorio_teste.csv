@@ -22,14 +22,14 @@ Gospel Cartoon;Desenhos;ok;video ok;0;https://stmv1.srvif.com/gospelcartoon/gosp
 Os Jetsons;Desenhos;ok;video ok;0;https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 Os Simpsons;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Pica-Pau;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
-Retro Cartoon;Desenhos;inconclusivo;rede: URLError;6;https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
+Retro Cartoon;Desenhos;quebrado;sem resposta;6;https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
 7-Maravilhas do Mundo;Documentário;youtube;player do YouTube (nao abre no SS IPTV);6;
 Amazon Sat;Documentário;ok;video ok;0;https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 Nasa TV;Documentário;quebrado;sem resposta;6;https://nasaplus.akamaized.net/output/14697-0.m3u8
 O Triângulo das Bermudas;Documentário;youtube;player do YouTube (nao abre no SS IPTV);6;
 All Sports TV;Esporte;sem_link;sem link no site;6;
 CazéTV;Esporte;ok;video ok;0;https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
-Motorvision.pt;Esporte;ok;video ok;0;https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
+Motorvision.pt;Esporte;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 Red Bull TV;Esporte;quebrado;sem resposta;6;https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8
 Canal 29;Filmes;quebrado;sem resposta;6;https://cdn.live.br1.jmvstream.com/webtv/trespassostv/playlist/chunklist.m3u8
 Casablanca (1942);Filmes;sem_link;sem link no site;6;
@@ -42,7 +42,7 @@ TV Clássicos;Filmes;inconclusivo;rede: URLError;0;https://stmv2.painelvideocast
 TV Digital Birigui;Filmes;ok;video ok;0;https://video03.logicahost.com.br/tvdigitalbirigui/tvdigitalbirigui/playlist.m3u8
 TV J.Sid;Filmes;ok;video ok;0;https://video05.logicahost.com.br/tvjsid/tvjsid/main_stream.m3u8
 TV Manchete;Filmes;ok;video ok;0;https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
-TV Megacine;Filmes;ok;video ok;0;https://cnn.hostlagarto.com/megacinetv/playlist.m3u8
+TV Megacine;Filmes;ok;video ok;0;https://cnn.hostlagarto.com/megacinetv/tracks-v1a1/mono.m3u8
 TV Natal;Filmes;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Séries;Filmes;ok;video ok;0;https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 Web TV Xtreme;Filmes;ok;video ok;0;https://stmv6.voxtvhd.com.br/canal1/canal1/playlist.m3u8
@@ -153,8 +153,8 @@ TV Equinócio;Outros;ok;video ok;0;https://cdn.jmvstream.com/w/LVW-10842/LVW1084
 TV Goiânia;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Japi;Outros;inconclusivo;rede: URLError;0;https://stmv1.paineltv.net/tvjapi/tvjapi/playlist.m3u8
 TV Justiça;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
-TV Master;Outros;inconclusivo;rede: URLError;0;https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/chunklist_w1177863025.m3u8
-TV Nova Play;Outros;quebrado;sem resposta;1;https://stream1.freetv.fun/play-tv-1.m3u8
+TV Master;Outros;ok;video ok;0;https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/chunklist_w1177863025.m3u8
+TV Nova Play;Outros;ok;video ok;0;https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8
 TV Oeste;Outros;sem_link;sem link no site;6;
 TV Ouro Negro;Outros;ok;video ok;0;https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
 TV Pombal;Outros;ok;video ok;0;https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/main_stream.m3u8
@@ -193,7 +193,7 @@ Record Minas Gerais (MG);Record;sem_link;sem link no site;6;
 Record PB. Tv Correio;Record;sem_link;sem link no site;6;
 Record Paulista (SP);Record;sem_link;sem link no site;6;
 Record RN;Record;ok;video ok;0;https://video08.logicahost.com.br/portaldatropical02/portaldatropical02/main_stream.m3u8
-Record RO. Sic Tv Rondônia;Record;inconclusivo;HTTP 403 (geo/login);0;https://5b33b873179a2.streamlock.net:1443/canal17/livestream/chunklist_w1103931632.m3u8
+Record RO. Sic Tv Rondônia;Record;ok;video ok;0;https://5b33b873179a2.streamlock.net:1443/canal17/livestream/chunklist_w1103931632.m3u8
 Record Reino Unido;Record;youtube;player do YouTube (nao abre no SS IPTV);6;
 Record Rio Preto;Record;sem_link;sem link no site;6;
 Record Rio de Janeiro (RJ);Record;sem_link;sem link no site;6;
@@ -227,7 +227,7 @@ RedeTV Tocantins;RedeTV;ok;video ok;0;https://5ad482a77183d.streamlock.net/admin
 TV Brasília;RedeTV;ok;video ok;0;https://tv02.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 TV Guará Ao Vivo no Maranhão;RedeTV;sem_link;sem link no site;6;
 TV Maior;RedeTV;sem_link;sem link no site;6;
-TV São Luís;RedeTV;ok;video ok;0;https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8/playlist.m3u8
+TV São Luís;RedeTV;quebrado;sem resposta;1;https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8/playlist.m3u8
 Assistir NSC TV;Religiosos;sem_link;sem link no site;6;
 Boa Vontade. LBV;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Igreja Universal;Religiosos;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist_0fbddf6a-70ed-4128-aef8-f545603a1386.m3u8
@@ -264,7 +264,7 @@ TV Difusora São Luís;SBT;sem_link;sem link no site;6;
 TV Jornal;SBT;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Serra Dourada;SBT;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Sorocaba;SBT;sem_link;sem link no site;6;
-Canal Futura;TV Aberta;ok;video ok;0;https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
+Canal Futura;TV Aberta;inconclusivo;rede: URLError;0;https://tv.unisc.br/hls/test.m3u8
 MasterChef;TV Aberta;ok;video ok;0;https://amg00627-amg00627c9-runtime-latam-2613.playouts.now.amagi.tv/ts-us-w2-n1/playlist/amg00627-banijayfast-masterchefbrazil-runtimelatam/cb543d167c6c638884cb3e65cef046a0f9661fde1d6988693eb5518975d1073edce2a59caa08ff16388f1ede7f0a66413a3e951fda77118fd87ea341763a1d759f9bac7bc089655ce183503528b37b1e51ff0e14c0530a60dcef1510ca6ce02a4b43aa4d3d0733d4bb08aa7f4fc2d50e8c62288afbdc7c30280b5f820c5bb6f60cf5f8b55d448b38c3022d72b4179f0a6173e3e66ed992e229dc12cc2fad36b5a8c2e8a2301c525c51836ad13b1c4c2a3db88d7c81c05eb7a0f6019e1bc249347b77e7b681eb0c48eed69fee998da98c55857afd882ac15036ae0c9705e35aef3afd59f7b11ce7c5cfaed85f3378d0783787d9d656cb1520c295c6b1d3c8d0766e90f5153774c862e7122a2d9cf2f1e4e5a925bbb9398cb8651c7795df15dbd5858ae1b4825d8f65e4f3b4c96d0c1e3844358f53f4ce369b318b2cf38e0137061c11fed4058dc6fe5b336940c9d20e85434be88bdac3f90729cf661442a7318c084b3cbe410616d224f79e337b9a665bd5475ad56c75d112b2e856b0cdbcc80921bcd2cb43851ec9bc18d7f00db12d711935bafc2850525f3fb7ca631e3b6dcc55eeb09bb927e96162297d4ca6cff2dae08e5984a875b77bc768e5351c/180/1920x1080_6046040/index.m3u8
 Rede Brasil;TV Aberta;ok;video ok;0;https://redebrasil.nuvemplay.live/hls/stream.m3u8
 Rede Minas;TV Aberta;ok;video ok;0;https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_w449142325_b2771072.m3u8
