@@ -2,7 +2,7 @@ canal;categoria;status;detalhe;falhas;link
 Agro Canal;Agronegócio;embed;player de terceiros (sem link direto);6;
 AgroBrasil;Agronegócio;embed;player de terceiros (sem link direto);6;
 AgroMais;Agronegócio;sem_link;sem link no site;6;
-Canal Rural;Agronegócio;ok;video ok;0;https://isaocorp.cloudecast.com/canalrural/tracks-v1a1/mono.m3u8
+Canal Rural;Agronegócio;inconclusivo;HTTP 401 (geo/login);0;https://isaocorp.cloudecast.com/canalrural/tracks-v1a1/mono.m3u8
 Canal do Boi;Agronegócio;embed;player de terceiros (sem link direto);6;
 Canal do Criador;Agronegócio;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV MS;Agronegócio;sem_link;sem link no site;6;
@@ -84,7 +84,7 @@ TV Vanguarda;Globo;sem_link;sem link no site;6;
 Elemental Channel;Música;ok;video ok;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 Kpop TV Play;Música;ok;video ok;0;https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
 Music TOP;Música;ok;video ok;0;https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
-Retro Music Television;Música;ok;video ok;0;https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
+Retro Music Television;Música;quebrado;sem resposta;1;https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 Retro Plus;Música;ok;video ok;0;https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
 TOP Mix TV;Música;ok;video ok;0;https://video03.logicahost.com.br/topmixtv/topmixtv/playlist.m3u8
 Top TV;Música;ok;video ok;0;https://isaocorp.cloudecast.com/toptv/index.m3u8
@@ -130,7 +130,7 @@ DW Español;Outros;ok;video ok;0;https://dwamdstream104.akamaized.net/hls/live/2
 GLN TV;Outros;ok;video ok;0;https://stmv2.srvsh.com.br/gerson8874/gerson8874/chunklist_w1499238232.m3u8
 ISTV;Outros;sem_link;sem link no site;6;
 Inova TV;Outros;sem_link;sem link no site;6;
-Loading TV;Outros;ok;video ok;0;https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+Loading TV;Outros;quebrado;sem resposta;1;https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 Londrina TV;Outros;ok;video ok;0;https://video05.logicahost.com.br/utvtv/utvtv/chunklist_w770337069.m3u8
 Master TV;Outros;ok;video ok;0;https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-masterchef-lgbr/playlist.m3u8
 Mega TV;Outros;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
@@ -227,7 +227,7 @@ RedeTV Tocantins;RedeTV;ok;video ok;0;https://5ad482a77183d.streamlock.net/admin
 TV Brasília;RedeTV;ok;video ok;0;https://tv02.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 TV Guará Ao Vivo no Maranhão;RedeTV;sem_link;sem link no site;6;
 TV Maior;RedeTV;sem_link;sem link no site;6;
-TV São Luís;RedeTV;quebrado;sem resposta;1;https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8/playlist.m3u8
+TV São Luís;RedeTV;ok;video ok;0;https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8/playlist.m3u8
 Assistir NSC TV;Religiosos;sem_link;sem link no site;6;
 Boa Vontade. LBV;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Igreja Universal;Religiosos;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist_0fbddf6a-70ed-4128-aef8-f545603a1386.m3u8
