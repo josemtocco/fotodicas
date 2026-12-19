@@ -16,7 +16,7 @@ Band Paulista (SP);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-1
 Band RS, Porto Alegre (RS);Band;quebrado;sem resposta;6;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/chunklist_w623985217_b1596000.m3u8
 Band Rio (RJ);Band;embed;player de terceiros (sem link direto);6;
 Band São Paulo (SP);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-TV Arapuan (Band PB);Band;ok;video ok;0;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+TV Arapuan (Band PB);Band;quebrado;sem resposta;1;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 TV Tribuna Band (PE);Band;embed;player de terceiros (sem link direto);6;
 Gospel Cartoon;Desenhos;ok;video ok;0;https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 Os Jetsons;Desenhos;ok;video ok;0;https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
@@ -44,7 +44,7 @@ TV J.Sid;Filmes;ok;video ok;0;https://video05.logicahost.com.br/tvjsid/tvjsid/ma
 TV Manchete;Filmes;ok;video ok;0;https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 TV Megacine;Filmes;ok;video ok;0;https://cnn.hostlagarto.com/megacinetv/tracks-v1a1/mono.m3u8
 TV Natal;Filmes;youtube;player do YouTube (nao abre no SS IPTV);6;
-TV Séries;Filmes;ok;video ok;0;https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
+TV Séries;Filmes;quebrado;sem resposta;1;https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 Web TV Xtreme;Filmes;ok;video ok;0;https://stmv6.voxtvhd.com.br/canal1/canal1/playlist.m3u8
 Assista TV Anhanguera;Globo;sem_link;sem link no site;6;
 Assista TV Globo ES;Globo;sem_link;sem link no site;6;
@@ -81,10 +81,10 @@ TV Integração;Globo;sem_link;sem link no site;6;
 TV Mirante;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
-Elemental Channel;Música;ok;video ok;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
+Elemental Channel;Música;inconclusivo;rede: URLError;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 Kpop TV Play;Música;ok;video ok;0;https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
 Music TOP;Música;ok;video ok;0;https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
-Retro Music Television;Música;quebrado;sem resposta;1;https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
+Retro Music Television;Música;ok;video ok;0;https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 Retro Plus;Música;ok;video ok;0;https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
 TOP Mix TV;Música;ok;video ok;0;https://video03.logicahost.com.br/topmixtv/topmixtv/playlist.m3u8
 Top TV;Música;ok;video ok;0;https://isaocorp.cloudecast.com/toptv/index.m3u8
@@ -130,7 +130,7 @@ DW Español;Outros;ok;video ok;0;https://dwamdstream104.akamaized.net/hls/live/2
 GLN TV;Outros;ok;video ok;0;https://stmv2.srvsh.com.br/gerson8874/gerson8874/chunklist_w1499238232.m3u8
 ISTV;Outros;sem_link;sem link no site;6;
 Inova TV;Outros;sem_link;sem link no site;6;
-Loading TV;Outros;quebrado;sem resposta;1;https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+Loading TV;Outros;ok;video ok;0;https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 Londrina TV;Outros;ok;video ok;0;https://video05.logicahost.com.br/utvtv/utvtv/chunklist_w770337069.m3u8
 Master TV;Outros;ok;video ok;0;https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-masterchef-lgbr/playlist.m3u8
 Mega TV;Outros;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
@@ -147,7 +147,7 @@ TOP TV Paraná;Outros;ok;video ok;0;https://isaocorp.cloudecast.com/toptv/tracks
 TV Alternativa;Outros;ok;video ok;0;https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 TV Alterosa;Outros;sem_link;sem link no site;6;
 TV Centro América;Outros;sem_link;sem link no site;6;
-TV Câmara dos Deputados;Outros;quebrado;sem resposta;6;https://stream3.camara.gov.br/tv1/manifest.m3u8
+TV Câmara dos Deputados;Outros;inconclusivo;rede: URLError;6;https://stream3.camara.gov.br/tv1/manifest.m3u8
 TV Destak;Outros;ok;video ok;0;https://video03.logicahost.com.br/pascoal/pascoal/playlist.m3u8
 TV Equinócio;Outros;ok;video ok;0;https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
 TV Goiânia;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
@@ -170,7 +170,7 @@ TVE RS;Outros;ok;video ok;0;https://streaming.procergs.com.br:8443/tve/smil:tve-
 Tela Viva;Outros;quebrado;sem resposta;6;https://srv4.zcast.com.br/telavivatv/telavivatv/playlist.m3u8
 Tv Grão Pará;Outros;inconclusivo;rede: URLError;0;https://video01.kshost.com.br:4443/moises3834/moises3834/master.m3u8
 Tv Progresso;Outros;sem_link;sem link no site;6;
-Vintage TV;Outros;ok;video ok;0;https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
+Vintage TV;Outros;inconclusivo;rede: URLError;0;https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
 Web TV Água Boa;Outros;sem_link;sem link no site;6;
 NDTV Blumenau;Record;sem_link;sem link no site;6;
 NDTV Chapecó;Record;sem_link;sem link no site;6;
