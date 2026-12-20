@@ -16,7 +16,7 @@ Band Paulista (SP);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-1
 Band RS, Porto Alegre (RS);Band;quebrado;sem resposta;6;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/chunklist_w623985217_b1596000.m3u8
 Band Rio (RJ);Band;embed;player de terceiros (sem link direto);6;
 Band São Paulo (SP);Band;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-TV Arapuan (Band PB);Band;quebrado;sem resposta;3;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+TV Arapuan (Band PB);Band;quebrado;sem resposta;4;https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 TV Tribuna Band (PE);Band;embed;player de terceiros (sem link direto);6;
 Gospel Cartoon;Desenhos;ok;video ok;0;https://stmv1.srvif.com/gospelcartoon/gospelcartoon/playlist.m3u8
 Os Jetsons;Desenhos;ok;video ok;0;https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
@@ -24,7 +24,7 @@ Os Simpsons;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Pica-Pau;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Retro Cartoon;Desenhos;quebrado;sem resposta;6;https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
 7-Maravilhas do Mundo;Documentário;youtube;player do YouTube (nao abre no SS IPTV);6;
-Amazon Sat;Documentário;ok;video ok;0;https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+Amazon Sat;Documentário;audio;somente audio;0;https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 Nasa TV;Documentário;quebrado;sem resposta;6;https://nasaplus.akamaized.net/output/14697-0.m3u8
 O Triângulo das Bermudas;Documentário;youtube;player do YouTube (nao abre no SS IPTV);6;
 All Sports TV;Esporte;sem_link;sem link no site;6;
@@ -33,7 +33,7 @@ Motorvision.pt;Esporte;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvu
 Red Bull TV;Esporte;quebrado;sem resposta;6;https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8
 Canal 29;Filmes;quebrado;sem resposta;6;https://cdn.live.br1.jmvstream.com/webtv/trespassostv/playlist/chunklist.m3u8
 Casablanca (1942);Filmes;sem_link;sem link no site;6;
-Classique TV;Filmes;quebrado;sem resposta;1;https://stmv1.srvif.com/classique/classique/playlist.m3u8
+Classique TV;Filmes;ok;video ok;0;https://stmv1.srvif.com/classique/classique/playlist.m3u8
 Classique Western;Filmes;quebrado;sem resposta;6;https://stmv2.painelvideocast.com.br/classiquew/classiquew/playlist.m3u8
 Gospel Movie Television;Filmes;ok;video ok;0;https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 TV Aracati;Filmes;ok;video ok;0;https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8
@@ -81,13 +81,13 @@ TV Integração;Globo;sem_link;sem link no site;6;
 TV Mirante;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
-Elemental Channel;Música;ok;video ok;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
-Kpop TV Play;Música;quebrado;sem resposta;1;https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
+Elemental Channel;Música;inconclusivo;rede: URLError;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
+Kpop TV Play;Música;ok;video ok;0;https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
 Music TOP;Música;ok;video ok;0;https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 Retro Music Television;Música;ok;video ok;0;https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 Retro Plus;Música;ok;video ok;0;https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
 TOP Mix TV;Música;ok;video ok;0;https://video03.logicahost.com.br/topmixtv/topmixtv/playlist.m3u8
-Top TV;Música;quebrado;sem resposta;1;https://isaocorp.cloudecast.com/toptv/index.m3u8
+Top TV;Música;quebrado;sem resposta;2;https://isaocorp.cloudecast.com/toptv/index.m3u8
 Trace TV Brasil;Música;ok;video ok;0;https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
 WebTv Music;Música;youtube;player do YouTube (nao abre no SS IPTV);6;
 Al Jazeera Arabic;Notícias;ok;video ok;0;https://live-hls-web-aja.getaj.net/AJA/02.m3u8
@@ -248,7 +248,7 @@ Rádio Jovem Pan News;Rádios;inconclusivo;rede: URLError;0;https://d6yfbj4xxtro
 Assistir SBT MS Ao Vivo Online em;SBT;quebrado;sem resposta;6;https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/chunklist_w1573018325.m3u8
 Assistir VTV;SBT;sem_link;sem link no site;6;
 Rede Massa;SBT;sem_link;sem link no site;6;
-SBT;SBT;ok;video ok;0;https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8
+SBT;SBT;quebrado;sem resposta;1;https://video05.logicahost.com.br/tvguajara/tvguajara/playlist.m3u8
 SBT Brasília (DF);SBT;quebrado;sem resposta;6;https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/chunklist_w1573018325.m3u8
 SBT Cuiabá;SBT;ok;video ok;0;https://video09.logicahost.com.br/sbtmutum/sbtmutum/playlist.m3u8
 SBT Interior (SP);SBT;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
