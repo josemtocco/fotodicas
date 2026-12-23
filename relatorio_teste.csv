@@ -2,7 +2,7 @@ canal;categoria;status;detalhe;falhas;link
 Agro Canal;Agronegócio;embed;player de terceiros (sem link direto);6;
 AgroBrasil;Agronegócio;embed;player de terceiros (sem link direto);6;
 AgroMais;Agronegócio;sem_link;sem link no site;6;
-Canal Rural;Agronegócio;inconclusivo;HTTP 401 (geo/login);0;https://isaocorp.cloudecast.com/canalrural/tracks-v1a1/mono.m3u8
+Canal Rural;Agronegócio;ok;video ok;0;https://isaocorp.cloudecast.com/canalrural/tracks-v1a1/mono.m3u8
 Canal do Boi;Agronegócio;embed;player de terceiros (sem link direto);6;
 Canal do Criador;Agronegócio;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV MS;Agronegócio;sem_link;sem link no site;6;
@@ -81,7 +81,7 @@ TV Integração;Globo;sem_link;sem link no site;6;
 TV Mirante;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
-Elemental Channel;Música;ok;video ok;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
+Elemental Channel;Música;inconclusivo;rede: URLError;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 Kpop TV Play;Música;ok;video ok;0;https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
 Music TOP;Música;ok;video ok;0;https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 Retro Music Television;Música;ok;video ok;0;https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
@@ -186,7 +186,7 @@ Record Cabrália;Record;quebrado;sem resposta;6;https://alanza.iptv2022.com/sh/R
 Record Goiás (GO);Record;sem_link;sem link no site;6;
 Record Guaíba (RS);Record;sem_link;sem link no site;6;
 Record Litoral e Vale;Record;sem_link;sem link no site;6;
-Record MT. TV Vila Real;Record;quebrado;sem resposta;2;https://5a2b083e9f360.streamlock.net/tvmt/tvmt.sdp/playlist.m3u8
+Record MT. TV Vila Real;Record;ok;video ok;0;https://5a2b083e9f360.streamlock.net/tvmt/tvmt.sdp/playlist.m3u8
 Record MT. Tv Conquista;Record;ok;video ok;0;https://tvconquistalrv.duckdns.org:3334/hls/tvconquistalrv.m3u8
 Record Manaus (AM);Record;sem_link;sem link no site;6;
 Record Minas Gerais (MG);Record;sem_link;sem link no site;6;
@@ -231,7 +231,7 @@ TV São Luís;RedeTV;ok;video ok;0;https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8
 Assistir NSC TV;Religiosos;sem_link;sem link no site;6;
 Boa Vontade. LBV;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Igreja Universal;Religiosos;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist_0fbddf6a-70ed-4128-aef8-f545603a1386.m3u8
-RIT TV;Religiosos;ok;video ok;0;https://acesso.ecast.site:3648/live/ritlive.m3u8
+RIT TV;Religiosos;ok;video ok;0;https://stream.ecast.com.br/rit-tv/tracks-v1a1/mono.m3u8
 Rede Brasil RBC;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Rede Gospel;Religiosos;ok;video ok;0;https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 Rede Vida;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
