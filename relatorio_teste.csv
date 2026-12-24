@@ -22,9 +22,9 @@ Gospel Cartoon;Desenhos;ok;video ok;0;https://stmv1.srvif.com/gospelcartoon/gosp
 Os Jetsons;Desenhos;ok;video ok;0;https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 Os Simpsons;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Pica-Pau;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
-Retro Cartoon;Desenhos;quebrado;sem resposta;6;https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
+Retro Cartoon;Desenhos;inconclusivo;rede: URLError;6;https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
 7-Maravilhas do Mundo;Documentário;youtube;player do YouTube (nao abre no SS IPTV);6;
-Amazon Sat;Documentário;ok;video ok;0;https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+Amazon Sat;Documentário;audio;somente audio;0;https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 Nasa TV;Documentário;quebrado;sem resposta;6;https://nasaplus.akamaized.net/output/14697-0.m3u8
 O Triângulo das Bermudas;Documentário;youtube;player do YouTube (nao abre no SS IPTV);6;
 All Sports TV;Esporte;sem_link;sem link no site;6;
@@ -81,7 +81,7 @@ TV Integração;Globo;sem_link;sem link no site;6;
 TV Mirante;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
-Elemental Channel;Música;inconclusivo;rede: URLError;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
+Elemental Channel;Música;ok;video ok;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 Kpop TV Play;Música;ok;video ok;0;https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
 Music TOP;Música;ok;video ok;0;https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 Retro Music Television;Música;ok;video ok;0;https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
@@ -243,7 +243,7 @@ TV Igreja Mundial;Religiosos;ok;video ok;0;https://igrejamundial.nuvemplay.live/
 TV Novo Tempo;Religiosos;inconclusivo;rede: URLError;0;https://stream.live.novotempo.com/tv/smil:tvnovotempo.smil/chunklist_b3628000_slpor.m3u8
 TV Pai Eterno;Religiosos;ok;video ok;0;https://video09.logicahost.com.br/paieterno/paieterno/main_stream.m3u8
 TV Sul Bahia;Religiosos;sem_link;sem link no site;6;
-TV Século 21;Religiosos;ok;video ok;0;https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/chunklist.m3u8
+TV Século 21;Religiosos;quebrado;sem resposta;1;https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/chunklist.m3u8
 Rádio Jovem Pan News;Rádios;inconclusivo;rede: URLError;0;https://d6yfbj4xxtrod.cloudfront.net/out/v1/7836eb391ec24452b149f3dc6df15bbd/index_2.m3u8
 Assistir SBT MS Ao Vivo Online em;SBT;quebrado;sem resposta;6;https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/chunklist_w1573018325.m3u8
 Assistir VTV;SBT;sem_link;sem link no site;6;
