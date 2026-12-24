@@ -24,7 +24,7 @@ Os Simpsons;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Pica-Pau;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Retro Cartoon;Desenhos;inconclusivo;rede: URLError;6;https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
 7-Maravilhas do Mundo;Documentário;youtube;player do YouTube (nao abre no SS IPTV);6;
-Amazon Sat;Documentário;audio;somente audio;0;https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+Amazon Sat;Documentário;ok;video ok;0;https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 Nasa TV;Documentário;quebrado;sem resposta;6;https://nasaplus.akamaized.net/output/14697-0.m3u8
 O Triângulo das Bermudas;Documentário;youtube;player do YouTube (nao abre no SS IPTV);6;
 All Sports TV;Esporte;sem_link;sem link no site;6;
@@ -147,7 +147,7 @@ TOP TV Paraná;Outros;ok;video ok;0;https://isaocorp.cloudecast.com/toptv/tracks
 TV Alternativa;Outros;ok;video ok;0;https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 TV Alterosa;Outros;sem_link;sem link no site;6;
 TV Centro América;Outros;sem_link;sem link no site;6;
-TV Câmara dos Deputados;Outros;quebrado;sem resposta;6;https://stream3.camara.gov.br/tv1/manifest.m3u8
+TV Câmara dos Deputados;Outros;inconclusivo;rede: URLError;6;https://stream3.camara.gov.br/tv1/manifest.m3u8
 TV Destak;Outros;ok;video ok;0;https://video03.logicahost.com.br/pascoal/pascoal/playlist.m3u8
 TV Equinócio;Outros;ok;video ok;0;https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/playlist.m3u8
 TV Goiânia;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
@@ -243,7 +243,7 @@ TV Igreja Mundial;Religiosos;ok;video ok;0;https://igrejamundial.nuvemplay.live/
 TV Novo Tempo;Religiosos;inconclusivo;rede: URLError;0;https://stream.live.novotempo.com/tv/smil:tvnovotempo.smil/chunklist_b3628000_slpor.m3u8
 TV Pai Eterno;Religiosos;ok;video ok;0;https://video09.logicahost.com.br/paieterno/paieterno/main_stream.m3u8
 TV Sul Bahia;Religiosos;sem_link;sem link no site;6;
-TV Século 21;Religiosos;quebrado;sem resposta;1;https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/chunklist.m3u8
+TV Século 21;Religiosos;quebrado;sem resposta;2;https://cdn.live.br1.jmvstream.com/w/LVW-19954/LVW19954_V2nXt9iI2m/chunklist.m3u8
 Rádio Jovem Pan News;Rádios;inconclusivo;rede: URLError;0;https://d6yfbj4xxtrod.cloudfront.net/out/v1/7836eb391ec24452b149f3dc6df15bbd/index_2.m3u8
 Assistir SBT MS Ao Vivo Online em;SBT;quebrado;sem resposta;6;https://stmv1.transmissaodigital.com/cidadeverdenovo/cidadeverdenovo/chunklist_w1573018325.m3u8
 Assistir VTV;SBT;sem_link;sem link no site;6;
