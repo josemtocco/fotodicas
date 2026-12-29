@@ -6,7 +6,7 @@ https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="cbs-news-24" tvg-name="CBS News 24/7" tvg-logo="https://fotodicas.com/img/cbs_news.webp" group-title="Notícias",CBS News 24/7
 https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
 #EXTINF:-1 tvg-id="cnn-portugal" tvg-name="CNN Portugal" tvg-logo="https://fotodicas.com/img/cnn-portugal.webp" group-title="Notícias",CNN Portugal
-https://video-auth6.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?nimblesessionid=2981798853&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjEvMjAyNiAxMjoxMjozOCBQTSZoYXNoX3ZhbHVlPTRHZnJUeXEwVnZmWGRsbXBqWmxIQ0E9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD0xMTc0NjU2Yy1jMjcxLTQxM2UtYTM5NC03ZmViZjQwM2JlNzU%3D
+https://video-auth6.iol.pt/live_cnn/live_cnn/edge_servers/cnn-720p/chunks.m3u8?nimblesessionid=2981798853
 #EXTINF:-1 tvg-id="dw-news" tvg-name="DW News" tvg-logo="https://fotodicas.com/img/dw-news.webp" group-title="Notícias",DW News
 https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 tvg-id="jovem-pan-news" tvg-name="Jovem Pan News" tvg-logo="https://fotodicas.com/img/jovem-pan-news.webp" group-title="Notícias",Jovem Pan News
