@@ -22,7 +22,7 @@ Gospel Cartoon;Desenhos;ok;video ok;0;https://stmv1.srvif.com/gospelcartoon/gosp
 Os Jetsons;Desenhos;ok;video ok;0;https://stmv1.srvif.com/jetsontv/jetsontv/playlist.m3u8
 Os Simpsons;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Pica-Pau;Desenhos;youtube;player do YouTube (nao abre no SS IPTV);6;
-Retro Cartoon;Desenhos;quebrado;sem resposta;6;https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
+Retro Cartoon;Desenhos;inconclusivo;rede: URLError;6;https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1755898069.m3u8
 7-Maravilhas do Mundo;Documentário;youtube;player do YouTube (nao abre no SS IPTV);6;
 Amazon Sat;Documentário;ok;video ok;0;https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 Nasa TV;Documentário;quebrado;sem resposta;6;https://nasaplus.akamaized.net/output/14697-0.m3u8
@@ -35,7 +35,7 @@ Canal 29;Filmes;quebrado;sem resposta;6;https://cdn.live.br1.jmvstream.com/webtv
 Casablanca (1942);Filmes;sem_link;sem link no site;6;
 Classique TV;Filmes;ok;video ok;0;https://stmv1.srvif.com/classique/classique/playlist.m3u8
 Classique Western;Filmes;quebrado;sem resposta;6;https://stmv2.painelvideocast.com.br/classiquew/classiquew/playlist.m3u8
-Gospel Movie Television;Filmes;quebrado;sem resposta;1;https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
+Gospel Movie Television;Filmes;ok;video ok;0;https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 TV Aracati;Filmes;ok;video ok;0;https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8
 TV Carioca Internacional;Filmes;ok;video ok;0;https://video03.logicahost.com.br/cariocainternacional1/cariocainternacional1/main_stream.m3u8
 TV Clássicos;Filmes;inconclusivo;rede: URLError;0;https://stmv2.painelvideocast.com.br/multicanais/multicanais/playlist.m3u8
@@ -81,7 +81,7 @@ TV Integração;Globo;sem_link;sem link no site;6;
 TV Mirante;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
-Elemental Channel;Música;ok;video ok;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
+Elemental Channel;Música;inconclusivo;rede: URLError;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
 Kpop TV Play;Música;ok;video ok;0;https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
 Music TOP;Música;ok;video ok;0;https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 Retro Music Television;Música;ok;video ok;0;https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
@@ -130,7 +130,7 @@ DW Español;Outros;ok;video ok;0;https://dwamdstream104.akamaized.net/hls/live/2
 GLN TV;Outros;ok;video ok;0;https://stmv2.srvsh.com.br/gerson8874/gerson8874/chunklist_w1499238232.m3u8
 ISTV;Outros;sem_link;sem link no site;6;
 Inova TV;Outros;sem_link;sem link no site;6;
-Loading TV;Outros;quebrado;sem resposta;1;https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+Loading TV;Outros;ok;video ok;0;https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 Londrina TV;Outros;ok;video ok;0;https://video05.logicahost.com.br/utvtv/utvtv/chunklist_w770337069.m3u8
 Master TV;Outros;ok;video ok;0;https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00627-banijaygroup-masterchef-lgbr/playlist.m3u8
 Mega TV;Outros;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
@@ -154,9 +154,9 @@ TV Goiânia;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Japi;Outros;inconclusivo;rede: URLError;0;https://stmv1.paineltv.net/tvjapi/tvjapi/playlist.m3u8
 TV Justiça;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Master;Outros;ok;video ok;0;https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/chunklist_w1177863025.m3u8
-TV Nova Play;Outros;ok;video ok;0;https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8
+TV Nova Play;Outros;quebrado;sem resposta;1;https://stream1.freetv.fun/play-tv-1.m3u8
 TV Oeste;Outros;sem_link;sem link no site;6;
-TV Ouro Negro;Outros;quebrado;sem resposta;1;https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
+TV Ouro Negro;Outros;ok;video ok;0;https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
 TV Pombal;Outros;ok;video ok;0;https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/main_stream.m3u8
 TV SIM Linhares;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Senado Federal;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
@@ -233,7 +233,7 @@ Boa Vontade. LBV;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Igreja Universal;Religiosos;ok;video ok;0;https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/chunklist_0fbddf6a-70ed-4128-aef8-f545603a1386.m3u8
 RIT TV;Religiosos;ok;video ok;0;https://stream.ecast.com.br/rit-tv/tracks-v1a1/mono.m3u8
 Rede Brasil RBC;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
-Rede Gospel;Religiosos;quebrado;sem resposta;1;https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
+Rede Gospel;Religiosos;ok;video ok;0;https://stmv1.srvif.com/gospelf/gospelf/playlist.m3u8
 Rede Vida;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
 Santuário de Fátima;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Aparecida;Religiosos;youtube;player do YouTube (nao abre no SS IPTV);6;
