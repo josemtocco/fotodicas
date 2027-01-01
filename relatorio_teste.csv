@@ -2,7 +2,7 @@ canal;categoria;status;detalhe;falhas;link
 Agro Canal;Agronegócio;sem_link;sem link no site;6;
 AgroBrasil;Agronegócio;sem_link;sem link no site;6;
 AgroMais;Agronegócio;sem_link;sem link no site;6;
-Canal Rural;Agronegócio;ok;video ok;0;https://isaocorp.cloudecast.com/canalrural/tracks-v1a1/mono.m3u8
+Canal Rural;Agronegócio;inconclusivo;HTTP 401 (geo/login);0;https://isaocorp.cloudecast.com/canalrural/tracks-v1a1/mono.m3u8
 Canal do Boi;Agronegócio;sem_link;sem link no site;6;
 Canal do Criador;Agronegócio;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV MS;Agronegócio;sem_link;sem link no site;6;
@@ -45,7 +45,7 @@ TV Manchete;Filmes;ok;video ok;0;https://stmv1.srvif.com/tvserie/tvserie/playlis
 TV Megacine;Filmes;ok;video ok;0;https://cnn.hostlagarto.com/megacinetv/tracks-v1a1/mono.m3u8
 TV Natal;Filmes;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Séries;Filmes;ok;video ok;0;https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
-Web TV Xtreme;Filmes;quebrado;sem resposta;1;https://stmv6.voxtvhd.com.br/canal1/canal1/playlist.m3u8
+Web TV Xtreme;Filmes;ok;video ok;0;https://stmv6.voxtvhd.com.br/canal1/canal1/playlist.m3u8
 Assista TV Anhanguera;Globo;sem_link;sem link no site;6;
 Assista TV Globo ES;Globo;sem_link;sem link no site;6;
 Assistir TV Cabo Branco;Globo;sem_link;sem link no site;6;
@@ -81,13 +81,13 @@ TV Integração;Globo;sem_link;sem link no site;6;
 TV Mirante;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
 TV Vanguarda;Globo;sem_link;sem link no site;6;
-Elemental Channel;Música;inconclusivo;rede: URLError;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
-Kpop TV Play;Música;quebrado;sem resposta;1;https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
+Elemental Channel;Música;ok;video ok;0;https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
+Kpop TV Play;Música;ok;video ok;0;https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
 Music TOP;Música;ok;video ok;0;https://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
 Retro Music Television;Música;ok;video ok;0;https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8
 Retro Plus;Música;ok;video ok;0;https://video06.logicahost.com.br/aretroplustv01/aretroplustv01/main_stream.m3u8
 TOP Mix TV;Música;ok;video ok;0;https://video03.logicahost.com.br/topmixtv/topmixtv/playlist.m3u8
-Top TV;Música;quebrado;sem resposta;1;https://isaocorp.cloudecast.com/toptv/index.m3u8
+Top TV;Música;ok;video ok;0;https://isaocorp.cloudecast.com/toptv/index.m3u8
 Trace TV Brasil;Música;ok;video ok;0;https://amg01131-tracetv-tracebrazuca-xiaomi-vvr19.amagi.tv/playlist/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
 WebTv Music;Música;youtube;player do YouTube (nao abre no SS IPTV);6;
 Al Jazeera Arabic;Notícias;ok;video ok;0;https://live-hls-web-aja.getaj.net/AJA/02.m3u8
@@ -156,7 +156,7 @@ TV Justiça;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Master;Outros;ok;video ok;0;https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/chunklist_w1177863025.m3u8
 TV Nova Play;Outros;ok;video ok;0;https://isaocorp.cloudecast.com/playtv/tracks-v1a1/mono.m3u8
 TV Oeste;Outros;sem_link;sem link no site;6;
-TV Ouro Negro;Outros;quebrado;sem resposta;1;https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
+TV Ouro Negro;Outros;ok;video ok;0;https://stmv1.srvstm.com/diegodemenezes3156/diegodemenezes3156/playlist.m3u8
 TV Pombal;Outros;ok;video ok;0;https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/main_stream.m3u8
 TV SIM Linhares;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
 TV Senado Federal;Outros;youtube;player do YouTube (nao abre no SS IPTV);6;
@@ -170,7 +170,7 @@ TVE RS;Outros;ok;video ok;0;https://streaming.procergs.com.br:8443/tve/smil:tve-
 Tela Viva;Outros;quebrado;sem resposta;6;https://srv4.zcast.com.br/telavivatv/telavivatv/playlist.m3u8
 Tv Grão Pará;Outros;inconclusivo;rede: URLError;0;https://video01.kshost.com.br:4443/moises3834/moises3834/master.m3u8
 Tv Progresso;Outros;sem_link;sem link no site;6;
-Vintage TV;Outros;ok;video ok;0;https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
+Vintage TV;Outros;inconclusivo;rede: URLError;0;https://video01.brascast.com/rogerio7271/rogerio7271/playlist.m3u8
 Web TV Água Boa;Outros;sem_link;sem link no site;6;
 NDTV Blumenau;Record;sem_link;sem link no site;6;
 NDTV Chapecó;Record;sem_link;sem link no site;6;
